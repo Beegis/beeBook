@@ -1,0 +1,14 @@
+[general]
+name=beeBook
+qgisMinimumVersion=3.40
+description=Georeferenced notebook: every point has a notes page (text, photos, freehand drawing) on dotted paper, saved as PDF
+about=Creates the point layer "beeBook". Each point added on the map is linked to an A4 dotted-paper page where you can write text, insert JPEG/PNG images and draw freehand (SVG export, 24 colours, line width and transparency). Each page is saved as a PDF, and all pages can be collected into a single PDF with a custom title, author, index and page numbers.
+version=1.5.0
+author=Mauro De Donatis
+email=
+tracker=
+repository=
+tags=notes,field,fieldwork,notebook,pdf,svg,drawing
+icon=icon.svg
+experimental=True
+deprecated=False
