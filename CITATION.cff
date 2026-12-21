@@ -7,6 +7,7 @@ authors:
     given-names: "Mauro"
     affiliation: "Department of Pure and Applied Sciences (DiSPeA), University of Urbino Carlo Bo, Italy"
 version: "1.5.0"
+doi: "10.5281/zenodo.25480979"
 license: GPL-3.0-or-later
 repository-code: "https://github.com/Beegis/beeBook"
 url: "https://beegis.it"
